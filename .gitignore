@@ -1,0 +1,4 @@
+# Minimal .gitignore for PHP server
+vendor/
+.env
+*.log
